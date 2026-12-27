@@ -23,10 +23,10 @@ The data is not in this repo. Use any folder holding `patients.csv`,
 | `python attack.py` | Attacks the query API and measures how well the guard holds (run the pipeline first) |
 
 ## How it works
-1.**Load** (`ingest.py`): reads all four files and logs every rejected row with a reason
-2.**Clean** (`normalize.py`, `drugs.py`): one date format, generic drug names, one unit per test
-3.**Protect** (`privacy.py`): made-up IDs, shifted dates, and a check for leaked details
-4.**Query** (`query.py`, `guard.py`): gives counts only, and refuses unsafe ones
+1. **Load** (`ingest.py`): reads all four files and logs every rejected row with a reason
+2. **Clean** (`normalize.py`, `drugs.py`): one date format, generic drug names, one unit per test
+3. **Protect** (`privacy.py`): made-up IDs, shifted dates, and a check for leaked details
+4. **Query** (`query.py`, `guard.py`): gives counts only, and refuses unsafe ones
 
 ## Research answer
 **66 patients**, the same before and after privacy. The pipeline calculates it each run and stops if the two don't match.
