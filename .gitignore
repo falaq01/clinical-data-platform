@@ -4,6 +4,7 @@
 *.duckdb
 *.duckdb.wal
 output/
+.secret_key
 data/
 
 __pycache__/

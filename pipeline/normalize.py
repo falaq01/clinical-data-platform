@@ -43,6 +43,10 @@ def clean_patients(db):
                    nullif(trim(ETHNICITY), '') AS ethnicity
             FROM raw_patients"""
     )
+    # Saved now as a date of its own, so shifting can't change it. Working out ages
+    # after the shift could be a day off, because of 29 February.
+    db.execute("ALTER TABLE clean_patients ADD COLUMN adult_from DATE")
+    db.execute("UPDATE clean_patients SET adult_from = birth_date + INTERVAL 18 YEAR")
     drop(db, "patients", "patient IS NULL OR trim(patient) = ''", "blank patient ID")
     drop(
         db,
