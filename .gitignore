@@ -1,0 +1,11 @@
+# Patient data and anything built from it must never reach GitHub
+*.csv
+*.zip
+*.duckdb
+*.duckdb.wal
+output/
+data/
+
+__pycache__/
+venv/
+.env
