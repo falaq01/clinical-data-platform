@@ -10,6 +10,7 @@ AI tool used: Claude
 - Comparing the three problems and planning the build
 - Writing the loading, cleaning, privacy and guard code, one step at a time
 - Explaining the code and SQL so I could understand and change it
+- Wrote the bad lab rows used to test the pipeline
 
 ## What it got wrong, and what changed
 | AI mistake | How it was caught | Fix |
