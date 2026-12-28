@@ -31,7 +31,7 @@ class TestGuard(unittest.TestCase):
 
 class TestDrugNames(unittest.TestCase):
     def test_brand_becomes_generic(self):
-        self.assertEqual(generic_name("Yaz 28 Day Pack"), "drospirenone / ethinyl estradiol")
+        self.assertEqual(generic_name("Verzenio 100 MG Oral Tablet"), "abemaciclib")
 
 
 if __name__ == "__main__":
