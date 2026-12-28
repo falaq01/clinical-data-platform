@@ -21,6 +21,7 @@ The data is not in this repo. Use any folder holding `patients.csv`,
 | `python -m pipeline.query` | Shows safe counts, a refusal and a blocked attack (run the pipeline first) |
 | `python bad_inputs.py` | Shows how the pipeline handles bad data |
 | `python attack.py` | Attacks the query API and measures how well the guard holds (run the pipeline first) |
+| `python -m unittest` | Runs the automated tests |
 
 ## How it works
 1. **Load** (`ingest.py`): reads all four files and logs every rejected row with a reason

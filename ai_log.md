@@ -6,6 +6,7 @@ AI tool used: Claude
 - Wrote the `count_by_drug` query, then debugged it from the error message
 - Ran the subtraction attack (85 - 84 = 1 person) to prove the risk was real
 - Wrote the bad lab rows used to test the pipeline
+- Wrote three of the five automated tests
 
 ## What I used AI for
 - Comparing the three problems and planning the build
